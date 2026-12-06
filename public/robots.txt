@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://1519151.xyz/sitemap.xml

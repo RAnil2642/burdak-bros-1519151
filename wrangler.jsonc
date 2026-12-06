@@ -1,0 +1,23 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "burdak-bros-1519151",
+  "main": "src/index.js",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./public",
+    "binding": "ASSETS",
+    "run_worker_first": true
+  },
+  "triggers": {
+    "crons": ["0 3 * * *"]
+  },
+  "routes": [
+    { "pattern": "1519151.xyz/*", "zone_name": "1519151.xyz" },
+    { "pattern": "www.1519151.xyz/*", "zone_name": "1519151.xyz" },
+    { "pattern": "ai.1519151.xyz/*", "zone_name": "1519151.xyz" },
+    { "pattern": "media.1519151.xyz/*", "zone_name": "1519151.xyz" },
+    { "pattern": "pdf.1519151.xyz/*", "zone_name": "1519151.xyz" },
+    { "pattern": "zip.1519151.xyz/*", "zone_name": "1519151.xyz" },
+    { "pattern": "dev.1519151.xyz/*", "zone_name": "1519151.xyz" }
+  ]
+}
